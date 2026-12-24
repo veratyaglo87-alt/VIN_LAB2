@@ -1,2 +1,2 @@
 # Проверка VIN
-Этап 3: добавлен поиск на странице по URL.
+Этап 4: unit-тесты; запуск: `python -m unittest discover -s tests`.
